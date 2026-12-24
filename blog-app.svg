@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Blog application project placeholder</title>
+  <desc id="description">Stylized browser window with a blog post layout.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#233129"/>
+      <stop offset="1" stop-color="#101714"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d5f79a"/>
+      <stop offset="1" stop-color="#9dd34c"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <circle cx="780" cy="102" r="145" fill="#c1ee78" opacity=".05"/>
+  <rect x="128" y="86" width="644" height="428" rx="12" fill="#131a16" stroke="#5d705e" stroke-opacity=".65"/>
+  <path d="M128 98a12 12 0 0 1 12-12h620a12 12 0 0 1 12 12v43H128z" fill="#202b24"/>
+  <circle cx="153" cy="113" r="5" fill="#c1ee78"/>
+  <circle cx="171" cy="113" r="5" fill="#879689"/>
+  <circle cx="189" cy="113" r="5" fill="#879689"/>
+  <rect x="244" y="104" width="384" height="18" rx="9" fill="#151d18" stroke="#344238"/>
+  <text x="436" y="117" fill="#849187" font-family="Arial, sans-serif" font-size="9" text-anchor="middle">myblog.example</text>
+  <text x="175" y="184" fill="#c1ee78" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">MY BLOG</text>
+  <rect x="175" y="201" width="174" height="11" rx="5" fill="#f1f3ed"/>
+  <rect x="175" y="224" width="213" height="6" rx="3" fill="#66736a"/>
+  <rect x="175" y="247" width="261" height="126" rx="6" fill="#25342a"/>
+  <path d="M175 342c41-52 72-40 112-6 28-35 68-45 149 0v37H175z" fill="url(#accent)" opacity=".55"/>
+  <circle cx="239" cy="288" r="20" fill="#c1ee78" opacity=".5"/>
+  <rect x="462" y="248" width="210" height="10" rx="5" fill="#dce4dd"/>
+  <rect x="462" y="272" width="238" height="6" rx="3" fill="#68766c"/>
+  <rect x="462" y="288" width="224" height="6" rx="3" fill="#68766c"/>
+  <rect x="462" y="304" width="205" height="6" rx="3" fill="#68766c"/>
+  <rect x="462" y="332" width="112" height="28" rx="4" fill="#c1ee78"/>
+  <text x="518" y="350" fill="#162015" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">READ ARTICLE</text>
+  <rect x="175" y="400" width="525" height="1" fill="#354238"/>
+  <rect x="175" y="420" width="98" height="7" rx="3" fill="#dce4dd"/>
+  <rect x="175" y="440" width="390" height="5" rx="2" fill="#66736a"/>
+  <rect x="175" y="454" width="475" height="5" rx="2" fill="#66736a"/>
+  <text x="450" y="558" fill="#9ba99e" font-family="Arial, sans-serif" font-size="11" letter-spacing="2" text-anchor="middle">PYTHON · FLASK · HTML · CSS</text>
+</svg>
